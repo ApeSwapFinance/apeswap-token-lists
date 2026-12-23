@@ -11,6 +11,14 @@
   "keywords": ["apeswap", "default"],
   "tokens": [
     {
+      "name": "Masal",
+      "symbol": "MSL",
+      "address": "0x27C81FfD6f23DDA8CC81E27871E1fB9e8b7376E9",
+      "chainId": 56,
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/ApeSwapFinance/apeswap-token-lists/main/assets/MSL.png"
+    },
+    {
       "name": "Wrapped IOTA",
       "symbol": "WIOTA",
       "address": "0x6e47f8d48a01b44DF3fFF35d258A10A3AEdC114c",
